@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@500;700&display=swap');
+
+:root {
+  color-scheme: dark;
+  --bg: #0f1115;
+  --bg-alt: #12151b;
+  --panel: #171b22;
+  --text: #f2f2f2;
+  --muted: #b6bcc7;
+  --line: #242a36;
+  --accent: #f2c14e;
+  --accent-dark: #c79b2a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #171b22 0, #0f1115 60%);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+}
+
+.app-root {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, rgba(23, 27, 34, 0.92), #0b0d11);
+  color: var(--text);
+}
+
+.page {
+  padding-top: 72px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+

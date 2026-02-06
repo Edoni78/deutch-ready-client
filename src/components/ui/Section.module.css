@@ -1,0 +1,24 @@
+.section {
+  padding: 56px 0;
+}
+
+@media (min-width: 840px) {
+  .section {
+    padding: 72px 0;
+  }
+}
+
+.default {
+  background: transparent;
+}
+
+.alt {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.muted {
+  background: radial-gradient(circle at top, #12151b 0, #0f1115 70%);
+}
+
